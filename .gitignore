@@ -1,0 +1,9 @@
+data/
+.idea/
+.venv/
+.env
+models/
+/eval/
+/test.py
+/scripts/
+/report.json
